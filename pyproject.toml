@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dafeiyu-memory"
+version = "0.1.0"
+description = "长期记忆系统：分层记忆、作用域隔离、搜索、遗忘与统计的独立 SQLite 实现"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+
+[tool.setuptools]
+py-modules = ["dafeiyu_memory"]
